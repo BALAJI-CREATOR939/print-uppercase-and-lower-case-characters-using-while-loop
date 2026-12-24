@@ -1,8 +1,16 @@
 #include<stdio.h>
-int Add_of_3_num_(int a,int b,int c){
-    int result = a+b+c;
-    printf("%d\n",result);
+void alphabets(){
+    char i='A',j='a';
+    while(i<='Z'){
+        printf("%c ",i);
+        i++;
+    }
+    printf("\n");
+    while(j<='z'){
+        printf("%c ",j);
+        j++;
+    }
 }
-int main(){
-    Add_of_3_num_(10,20,30);
+    void main(){
+        alphabets();
 }
